@@ -1,6 +1,6 @@
-from django.shortcuts import render
+from django.shortcuts import render , get_object_or_404
 from django.db.models import Q 
-from .models import Category, Post, Author
+from .models import Category, Post, Author , About
 
 def get_author(user):
     qs = Author.objects.filter(user=user)
@@ -62,3 +62,7 @@ def allposts(request):
         'posts': posts,
     }
     return render(request, 'all_posts.html', context)
+
+def about(request):
+    about_data = About.objects.first() 
+    return render(request, 'about_page.html', {'about': about_data})  

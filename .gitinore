@@ -1,0 +1,19 @@
+# Virtual mühit (venv) - bu çox yer tutur və hər kəs özü yaradır
+venv/
+env/
+ENV/
+
+# Python-un müvəqqəti faylları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Verilənlər bazası (SQLite) - bazanı GitHub-a atmaq məsləhət deyil
+db.sqlite3
+
+# Şəkillər və yüklənən fayllar (Media)
+media/
+
+# IDE ayarları
+.vscode/
+.idea/  
